@@ -1,8 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:25:52.475Z",
-  "overall": "operational",
-  "reasons": [],
+  "generatedAt": "2026-11-29T03:54:15.840Z",
+  "overall": "degraded",
+  "reasons": [
+    {
+      "type": "pipeline",
+      "id": "pages-build",
+      "reason": "failing"
+    }
+  ],
   "rules": {
     "outage": "a critical monitor is down",
     "degraded": "another monitor is down, a monitor is slower than its slowMs, or a pipeline that affects the overall status failed its latest decisive run or could not be read",
@@ -27,11 +33,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 96,
+      "latencyMs": 196,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-29T03:25:52.475Z",
+      "checkedAt": "2026-11-29T03:54:15.840Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -58,11 +64,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 95,
+      "latencyMs": 194,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-29T03:25:52.475Z",
+      "checkedAt": "2026-11-29T03:54:15.840Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -89,11 +95,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 86,
+      "latencyMs": 186,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-29T03:25:52.475Z",
+      "checkedAt": "2026-11-29T03:54:15.840Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -120,11 +126,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 114,
+      "latencyMs": 319,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-29T03:25:52.475Z",
+      "checkedAt": "2026-11-29T03:54:15.840Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -136,7 +142,7 @@
         }
       },
       "latency24h": {
-        "p50": 257,
+        "p50": 260,
         "p95": 354,
         "samples": 53
       }
@@ -200,44 +206,44 @@
       "branch": "main",
       "affectsOverall": true,
       "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions",
-      "state": "passing",
+      "state": "failing",
       "inProgress": false,
       "latestRun": {
-        "id": 46218149610,
-        "number": 1711,
+        "id": 46220320168,
+        "number": 1712,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46218149610",
-        "headSha": "6f471645163879605a3fb59aa1d111657a986049",
-        "createdAt": "2026-11-29T02:57:32Z",
-        "startedAt": "2026-11-29T02:57:32Z",
-        "updatedAt": "2026-11-29T02:57:55Z",
-        "durationSeconds": 23
+        "conclusion": "failure",
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46220320168",
+        "headSha": "3ebd548f4ca428059cb8175cd5cfcdc20c147f70",
+        "createdAt": "2026-11-29T03:25:55Z",
+        "startedAt": "2026-11-29T03:25:55Z",
+        "updatedAt": "2026-11-29T03:26:45Z",
+        "durationSeconds": 50
       },
       "lastCompletedRun": {
-        "id": 46218149610,
-        "number": 1711,
+        "id": 46220320168,
+        "number": 1712,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46218149610",
-        "headSha": "6f471645163879605a3fb59aa1d111657a986049",
-        "createdAt": "2026-11-29T02:57:32Z",
-        "startedAt": "2026-11-29T02:57:32Z",
-        "updatedAt": "2026-11-29T02:57:55Z",
-        "durationSeconds": 23
+        "conclusion": "failure",
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46220320168",
+        "headSha": "3ebd548f4ca428059cb8175cd5cfcdc20c147f70",
+        "createdAt": "2026-11-29T03:25:55Z",
+        "startedAt": "2026-11-29T03:25:55Z",
+        "updatedAt": "2026-11-29T03:26:45Z",
+        "durationSeconds": 50
       },
       "lastSuccessAt": "2026-11-29T02:57:55Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
-        "succeeded": 20,
-        "rate": 1
+        "succeeded": 19,
+        "rate": 0.95
       },
       "error": null
     },
