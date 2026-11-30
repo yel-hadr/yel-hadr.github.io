@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T12:39:23.387Z",
+  "generatedAt": "2026-11-30T13:07:47.101Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 81,
+      "latencyMs": 160,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-30T12:39:23.387Z",
+      "checkedAt": "2026-11-30T13:07:47.101Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 91,
+      "latencyMs": 245,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-30T12:39:23.387Z",
+      "checkedAt": "2026-11-30T13:07:47.101Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,7 +74,7 @@
         }
       },
       "latency24h": {
-        "p50": 162,
+        "p50": 163,
         "p95": 343,
         "samples": 54
       }
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 93,
+      "latencyMs": 173,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-30T12:39:23.387Z",
+      "checkedAt": "2026-11-30T13:07:47.101Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 212,
+      "latencyMs": 273,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-11-30T12:39:23.387Z",
+      "checkedAt": "2026-11-30T13:07:47.101Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -137,7 +137,7 @@
       },
       "latency24h": {
         "p50": 234,
-        "p95": 385,
+        "p95": 353,
         "samples": 54
       }
     }
@@ -203,36 +203,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 46416125234,
-        "number": 1784,
+        "id": 46420727422,
+        "number": 1785,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46416125234",
-        "headSha": "8fc5bf79db84ccb5e6419006d42aef1b66efbb4d",
-        "createdAt": "2026-11-30T12:10:53Z",
-        "startedAt": "2026-11-30T12:10:53Z",
-        "updatedAt": "2026-11-30T12:11:16Z",
-        "durationSeconds": 23
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46420727422",
+        "headSha": "5d3f8802e4778a304ab02d997918bc2643d0a257",
+        "createdAt": "2026-11-30T12:39:26Z",
+        "startedAt": "2026-11-30T12:39:26Z",
+        "updatedAt": "2026-11-30T12:40:07Z",
+        "durationSeconds": 41
       },
       "lastCompletedRun": {
-        "id": 46416125234,
-        "number": 1784,
+        "id": 46420727422,
+        "number": 1785,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46416125234",
-        "headSha": "8fc5bf79db84ccb5e6419006d42aef1b66efbb4d",
-        "createdAt": "2026-11-30T12:10:53Z",
-        "startedAt": "2026-11-30T12:10:53Z",
-        "updatedAt": "2026-11-30T12:11:16Z",
-        "durationSeconds": 23
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46420727422",
+        "headSha": "5d3f8802e4778a304ab02d997918bc2643d0a257",
+        "createdAt": "2026-11-30T12:39:26Z",
+        "startedAt": "2026-11-30T12:39:26Z",
+        "updatedAt": "2026-11-30T12:40:07Z",
+        "durationSeconds": 41
       },
-      "lastSuccessAt": "2026-11-30T12:11:16Z",
+      "lastSuccessAt": "2026-11-30T12:40:07Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
