@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:53:43.031Z",
+  "generatedAt": "2026-12-02T23:22:08.526Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 227,
+      "latencyMs": 142,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-02T22:53:43.031Z",
+      "checkedAt": "2026-12-02T23:22:08.526Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -43,7 +43,7 @@
         }
       },
       "latency24h": {
-        "p50": 184,
+        "p50": 180,
         "p95": 315,
         "samples": 51
       }
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 231,
+      "latencyMs": 108,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-02T22:53:43.031Z",
+      "checkedAt": "2026-12-02T23:22:08.526Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,7 +74,7 @@
         }
       },
       "latency24h": {
-        "p50": 178,
+        "p50": 174,
         "p95": 429,
         "samples": 51
       }
@@ -93,7 +93,7 @@
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-02T22:53:43.031Z",
+      "checkedAt": "2026-12-02T23:22:08.526Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -105,7 +105,7 @@
         }
       },
       "latency24h": {
-        "p50": 169,
+        "p50": 167,
         "p95": 275,
         "samples": 51
       }
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 260,
+      "latencyMs": 152,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-02T22:53:43.031Z",
+      "checkedAt": "2026-12-02T23:22:08.526Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -203,36 +203,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 46984776791,
-        "number": 1907,
+        "id": 46989488255,
+        "number": 1908,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46984776791",
-        "headSha": "53e0ff527fe6cd139f0f37f0d715e6a434f000c8",
-        "createdAt": "2026-12-02T22:25:16Z",
-        "startedAt": "2026-12-02T22:25:16Z",
-        "updatedAt": "2026-12-02T22:25:46Z",
-        "durationSeconds": 30
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46989488255",
+        "headSha": "d388a7546e6b85905528a2e13b468364dca31a1a",
+        "createdAt": "2026-12-02T22:53:46Z",
+        "startedAt": "2026-12-02T22:53:46Z",
+        "updatedAt": "2026-12-02T22:54:11Z",
+        "durationSeconds": 25
       },
       "lastCompletedRun": {
-        "id": 46984776791,
-        "number": 1907,
+        "id": 46989488255,
+        "number": 1908,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46984776791",
-        "headSha": "53e0ff527fe6cd139f0f37f0d715e6a434f000c8",
-        "createdAt": "2026-12-02T22:25:16Z",
-        "startedAt": "2026-12-02T22:25:16Z",
-        "updatedAt": "2026-12-02T22:25:46Z",
-        "durationSeconds": 30
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/46989488255",
+        "headSha": "d388a7546e6b85905528a2e13b468364dca31a1a",
+        "createdAt": "2026-12-02T22:53:46Z",
+        "startedAt": "2026-12-02T22:53:46Z",
+        "updatedAt": "2026-12-02T22:54:11Z",
+        "durationSeconds": 25
       },
-      "lastSuccessAt": "2026-12-02T22:25:46Z",
+      "lastSuccessAt": "2026-12-02T22:54:11Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
