@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:16:12.599Z",
+  "generatedAt": "2026-12-03T01:44:36.627Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 163,
+      "latencyMs": 150,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-03T01:16:12.599Z",
+      "checkedAt": "2026-12-03T01:44:36.627Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -43,7 +43,7 @@
         }
       },
       "latency24h": {
-        "p50": 180,
+        "p50": 178,
         "p95": 329,
         "samples": 51
       }
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 173,
+      "latencyMs": 141,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-03T01:16:12.599Z",
+      "checkedAt": "2026-12-03T01:44:36.627Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,8 +74,8 @@
         }
       },
       "latency24h": {
-        "p50": 174,
-        "p95": 429,
+        "p50": 173,
+        "p95": 414,
         "samples": 51
       }
     },
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 170,
+      "latencyMs": 218,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-03T01:16:12.599Z",
+      "checkedAt": "2026-12-03T01:44:36.627Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 337,
+      "latencyMs": 325,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-03T01:16:12.599Z",
+      "checkedAt": "2026-12-03T01:44:36.627Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -203,36 +203,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 47006210688,
-        "number": 1912,
+        "id": 47010152288,
+        "number": 1913,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/47006210688",
-        "headSha": "e359b11f963da1e32fe3264e36a5f16dcd9bcdfc",
-        "createdAt": "2026-12-03T00:47:48Z",
-        "startedAt": "2026-12-03T00:47:48Z",
-        "updatedAt": "2026-12-03T00:48:17Z",
-        "durationSeconds": 29
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/47010152288",
+        "headSha": "f4701104e90b0aefc110da0e3b1af9f561e2f4f0",
+        "createdAt": "2026-12-03T01:16:16Z",
+        "startedAt": "2026-12-03T01:16:16Z",
+        "updatedAt": "2026-12-03T01:16:50Z",
+        "durationSeconds": 34
       },
       "lastCompletedRun": {
-        "id": 47006210688,
-        "number": 1912,
+        "id": 47010152288,
+        "number": 1913,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/47006210688",
-        "headSha": "e359b11f963da1e32fe3264e36a5f16dcd9bcdfc",
-        "createdAt": "2026-12-03T00:47:48Z",
-        "startedAt": "2026-12-03T00:47:48Z",
-        "updatedAt": "2026-12-03T00:48:17Z",
-        "durationSeconds": 29
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/47010152288",
+        "headSha": "f4701104e90b0aefc110da0e3b1af9f561e2f4f0",
+        "createdAt": "2026-12-03T01:16:16Z",
+        "startedAt": "2026-12-03T01:16:16Z",
+        "updatedAt": "2026-12-03T01:16:50Z",
+        "durationSeconds": 34
       },
-      "lastSuccessAt": "2026-12-03T00:48:17Z",
+      "lastSuccessAt": "2026-12-03T01:16:50Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
