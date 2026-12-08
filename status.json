@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:24:58.466Z",
+  "generatedAt": "2026-12-08T19:43:04.512Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,15 +27,15 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 149,
+      "latencyMs": 210,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-08T19:24:58.466Z",
+      "checkedAt": "2026-12-08T19:43:04.512Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 47
+          "samples": 48
         },
         "7d": {
           "ratio": 1,
@@ -45,28 +45,28 @@
       "latency24h": {
         "p50": 168,
         "p95": 327,
-        "samples": 47
+        "samples": 48
       }
     },
     {
       "id": "resume",
-      "name": "Resume (PDF)",
+      "name": "Resume (PDF, English)",
       "kind": "http",
-      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_Resume.pdf",
+      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_Resume_EN.pdf",
       "method": "GET",
       "critical": false,
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 155,
+      "latencyMs": 249,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-08T19:24:58.466Z",
+      "checkedAt": "2026-12-08T19:43:04.512Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 47
+          "samples": 48
         },
         "7d": {
           "ratio": 1,
@@ -76,7 +76,38 @@
       "latency24h": {
         "p50": 187,
         "p95": 411,
-        "samples": 47
+        "samples": 48
+      }
+    },
+    {
+      "id": "resume-fr",
+      "name": "Resume (PDF, French)",
+      "kind": "http",
+      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_CV_FR.pdf",
+      "method": "GET",
+      "critical": false,
+      "state": "up",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 188,
+      "slowMs": 3000,
+      "attempts": 1,
+      "error": null,
+      "checkedAt": "2026-12-08T19:43:04.512Z",
+      "uptime": {
+        "24h": {
+          "ratio": 1,
+          "samples": 1
+        },
+        "7d": {
+          "ratio": 1,
+          "samples": 1
+        }
+      },
+      "latency24h": {
+        "p50": 188,
+        "p95": 188,
+        "samples": 1
       }
     },
     {
@@ -89,15 +120,15 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 180,
+      "latencyMs": 210,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-08T19:24:58.466Z",
+      "checkedAt": "2026-12-08T19:43:04.512Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 47
+          "samples": 48
         },
         "7d": {
           "ratio": 1,
@@ -107,7 +138,7 @@
       "latency24h": {
         "p50": 167,
         "p95": 378,
-        "samples": 47
+        "samples": 48
       }
     },
     {
@@ -120,15 +151,15 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 326,
+      "latencyMs": 333,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-08T19:24:58.466Z",
+      "checkedAt": "2026-12-08T19:43:04.512Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 47
+          "samples": 48
         },
         "7d": {
           "ratio": 1,
@@ -138,7 +169,7 @@
       "latency24h": {
         "p50": 249,
         "p95": 404,
-        "samples": 47
+        "samples": 48
       }
     }
   ],
@@ -154,36 +185,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 42089025628,
-        "number": 139,
-        "title": "Merge pull request #65 from yel-hadr/blog-column-ease",
+        "id": 48143569770,
+        "number": 144,
+        "title": "Merge pull request #66: Resume: 42 Paris, new phone, English and Fren…",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/42089025628",
-        "headSha": "a27a9b84d39c73f1ce4ab722f773d1c85df606c7",
-        "createdAt": "2026-11-05T18:56:11Z",
-        "startedAt": "2026-11-05T18:56:11Z",
-        "updatedAt": "2026-11-05T18:57:37Z",
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48143569770",
+        "headSha": "775d97172bf2703b8a4ba96f2f0c59e287e0c388",
+        "createdAt": "2026-12-08T19:34:04Z",
+        "startedAt": "2026-12-08T19:34:04Z",
+        "updatedAt": "2026-12-08T19:35:30Z",
         "durationSeconds": 86
       },
       "lastCompletedRun": {
-        "id": 42089025628,
-        "number": 139,
-        "title": "Merge pull request #65 from yel-hadr/blog-column-ease",
+        "id": 48143569770,
+        "number": 144,
+        "title": "Merge pull request #66: Resume: 42 Paris, new phone, English and Fren…",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/42089025628",
-        "headSha": "a27a9b84d39c73f1ce4ab722f773d1c85df606c7",
-        "createdAt": "2026-11-05T18:56:11Z",
-        "startedAt": "2026-11-05T18:56:11Z",
-        "updatedAt": "2026-11-05T18:57:37Z",
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48143569770",
+        "headSha": "775d97172bf2703b8a4ba96f2f0c59e287e0c388",
+        "createdAt": "2026-12-08T19:34:04Z",
+        "startedAt": "2026-12-08T19:34:04Z",
+        "updatedAt": "2026-12-08T19:35:30Z",
         "durationSeconds": 86
       },
-      "lastSuccessAt": "2026-11-05T18:57:37Z",
+      "lastSuccessAt": "2026-12-08T19:35:30Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
@@ -203,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 48136177985,
-        "number": 2203,
+        "id": 48143775058,
+        "number": 2205,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48136177985",
-        "headSha": "a1c48c8e39f7f33a36ec4a565707c5798eeb8ce3",
-        "createdAt": "2026-12-08T18:56:35Z",
-        "startedAt": "2026-12-08T18:56:35Z",
-        "updatedAt": "2026-12-08T18:57:00Z",
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48143775058",
+        "headSha": "8c2d56e71ca27d6730b5bf02c321cd0eab8edbeb",
+        "createdAt": "2026-12-08T19:35:05Z",
+        "startedAt": "2026-12-08T19:35:05Z",
+        "updatedAt": "2026-12-08T19:35:30Z",
         "durationSeconds": 25
       },
       "lastCompletedRun": {
-        "id": 48136177985,
-        "number": 2203,
+        "id": 48143775058,
+        "number": 2205,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48136177985",
-        "headSha": "a1c48c8e39f7f33a36ec4a565707c5798eeb8ce3",
-        "createdAt": "2026-12-08T18:56:35Z",
-        "startedAt": "2026-12-08T18:56:35Z",
-        "updatedAt": "2026-12-08T18:57:00Z",
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48143775058",
+        "headSha": "8c2d56e71ca27d6730b5bf02c321cd0eab8edbeb",
+        "createdAt": "2026-12-08T19:35:05Z",
+        "startedAt": "2026-12-08T19:35:05Z",
+        "updatedAt": "2026-12-08T19:35:30Z",
         "durationSeconds": 25
       },
-      "lastSuccessAt": "2026-12-08T18:57:00Z",
+      "lastSuccessAt": "2026-12-08T19:35:30Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
