@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:45:27.139Z",
+  "generatedAt": "2026-12-09T13:42:10.690Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -14,7 +14,7 @@
   },
   "history": {
     "loaded": true,
-    "samples": 356
+    "samples": 355
   },
   "monitors": [
     {
@@ -27,25 +27,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 87,
+      "latencyMs": 163,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-09T12:45:27.139Z",
+      "checkedAt": "2026-12-09T13:42:10.690Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 52
+          "samples": 51
         },
         "7d": {
           "ratio": 1,
-          "samples": 356
+          "samples": 355
         }
       },
       "latency24h": {
-        "p50": 169,
+        "p50": 168,
         "p95": 383,
-        "samples": 52
+        "samples": 51
       }
     },
     {
@@ -58,25 +58,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 94,
+      "latencyMs": 168,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-09T12:45:27.139Z",
+      "checkedAt": "2026-12-09T13:42:10.690Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 52
+          "samples": 51
         },
         "7d": {
           "ratio": 1,
-          "samples": 356
+          "samples": 355
         }
       },
       "latency24h": {
         "p50": 166,
         "p95": 347,
-        "samples": 52
+        "samples": 51
       }
     },
     {
@@ -89,25 +89,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 104,
+      "latencyMs": 170,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-09T12:45:27.139Z",
+      "checkedAt": "2026-12-09T13:42:10.690Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 37
+          "samples": 38
         },
         "7d": {
           "ratio": 1,
-          "samples": 37
+          "samples": 38
         }
       },
       "latency24h": {
-        "p50": 186,
+        "p50": 171,
         "p95": 385,
-        "samples": 37
+        "samples": 38
       }
     },
     {
@@ -120,25 +120,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 91,
+      "latencyMs": 168,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-09T12:45:27.139Z",
+      "checkedAt": "2026-12-09T13:42:10.690Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 52
+          "samples": 51
         },
         "7d": {
           "ratio": 1,
-          "samples": 356
+          "samples": 355
         }
       },
       "latency24h": {
-        "p50": 171,
+        "p50": 169,
         "p95": 378,
-        "samples": 52
+        "samples": 51
       }
     },
     {
@@ -151,25 +151,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 214,
+      "latencyMs": 218,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-09T12:45:27.139Z",
+      "checkedAt": "2026-12-09T13:42:10.690Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 52
+          "samples": 51
         },
         "7d": {
           "ratio": 1,
-          "samples": 356
+          "samples": 355
         }
       },
       "latency24h": {
         "p50": 290,
         "p95": 418,
-        "samples": 52
+        "samples": 51
       }
     }
   ],
@@ -185,36 +185,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 48143569770,
-        "number": 144,
-        "title": "Merge pull request #66: Resume: 42 Paris, new phone, English and Fren…",
+        "id": 48309870912,
+        "number": 146,
+        "title": "Merge pull request #67: Resume: work-study goal, more projects, and a…",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48143569770",
-        "headSha": "775d97172bf2703b8a4ba96f2f0c59e287e0c388",
-        "createdAt": "2026-12-08T19:34:04Z",
-        "startedAt": "2026-12-08T19:34:04Z",
-        "updatedAt": "2026-12-08T19:35:30Z",
-        "durationSeconds": 86
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48309870912",
+        "headSha": "d3c7708495228441eaf80df2495dd7fb7438ea89",
+        "createdAt": "2026-12-09T13:13:14Z",
+        "startedAt": "2026-12-09T13:13:14Z",
+        "updatedAt": "2026-12-09T13:14:39Z",
+        "durationSeconds": 85
       },
       "lastCompletedRun": {
-        "id": 48143569770,
-        "number": 144,
-        "title": "Merge pull request #66: Resume: 42 Paris, new phone, English and Fren…",
+        "id": 48309870912,
+        "number": 146,
+        "title": "Merge pull request #67: Resume: work-study goal, more projects, and a…",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48143569770",
-        "headSha": "775d97172bf2703b8a4ba96f2f0c59e287e0c388",
-        "createdAt": "2026-12-08T19:34:04Z",
-        "startedAt": "2026-12-08T19:34:04Z",
-        "updatedAt": "2026-12-08T19:35:30Z",
-        "durationSeconds": 86
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48309870912",
+        "headSha": "d3c7708495228441eaf80df2495dd7fb7438ea89",
+        "createdAt": "2026-12-09T13:13:14Z",
+        "startedAt": "2026-12-09T13:13:14Z",
+        "updatedAt": "2026-12-09T13:14:39Z",
+        "durationSeconds": 85
       },
-      "lastSuccessAt": "2026-12-08T19:35:30Z",
+      "lastSuccessAt": "2026-12-09T13:14:39Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 48299983178,
-        "number": 2241,
+        "id": 48310054607,
+        "number": 2243,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48299983178",
-        "headSha": "57951f5adb30efb13de34661e4e62a28f682ca39",
-        "createdAt": "2026-12-09T12:17:06Z",
-        "startedAt": "2026-12-09T12:17:06Z",
-        "updatedAt": "2026-12-09T12:17:31Z",
-        "durationSeconds": 25
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48310054607",
+        "headSha": "1adfb5eb312802d35dc6faae0c37f1ae5bde3b1d",
+        "createdAt": "2026-12-09T13:14:15Z",
+        "startedAt": "2026-12-09T13:14:15Z",
+        "updatedAt": "2026-12-09T13:14:52Z",
+        "durationSeconds": 37
       },
       "lastCompletedRun": {
-        "id": 48299983178,
-        "number": 2241,
+        "id": 48310054607,
+        "number": 2243,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48299983178",
-        "headSha": "57951f5adb30efb13de34661e4e62a28f682ca39",
-        "createdAt": "2026-12-09T12:17:06Z",
-        "startedAt": "2026-12-09T12:17:06Z",
-        "updatedAt": "2026-12-09T12:17:31Z",
-        "durationSeconds": 25
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/48310054607",
+        "headSha": "1adfb5eb312802d35dc6faae0c37f1ae5bde3b1d",
+        "createdAt": "2026-12-09T13:14:15Z",
+        "startedAt": "2026-12-09T13:14:15Z",
+        "updatedAt": "2026-12-09T13:14:52Z",
+        "durationSeconds": 37
       },
-      "lastSuccessAt": "2026-12-09T12:17:31Z",
+      "lastSuccessAt": "2026-12-09T13:14:52Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
