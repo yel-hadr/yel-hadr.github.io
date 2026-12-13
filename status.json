@@ -1,8 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T17:47:52.151Z",
-  "overall": "operational",
-  "reasons": [],
+  "generatedAt": "2026-12-13T18:16:52.939Z",
+  "overall": "degraded",
+  "reasons": [
+    {
+      "type": "monitor",
+      "id": "resume-fr",
+      "reason": "slow"
+    }
+  ],
   "rules": {
     "outage": "a critical monitor is down",
     "degraded": "another monitor is down, a monitor is slower than its slowMs, or a pipeline that affects the overall status failed its latest decisive run or could not be read",
@@ -27,11 +33,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 178,
+      "latencyMs": 2143,
       "slowMs": 3000,
-      "attempts": 1,
+      "attempts": 2,
       "error": null,
-      "checkedAt": "2026-12-13T17:47:52.151Z",
+      "checkedAt": "2026-12-13T18:16:52.939Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -43,8 +49,8 @@
         }
       },
       "latency24h": {
-        "p50": 166,
-        "p95": 339,
+        "p50": 168,
+        "p95": 346,
         "samples": 52
       }
     },
@@ -58,11 +64,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 169,
+      "latencyMs": 118,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-13T17:47:52.151Z",
+      "checkedAt": "2026-12-13T18:16:52.939Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -86,14 +92,14 @@
       "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_CV_FR.pdf",
       "method": "GET",
       "critical": false,
-      "state": "up",
+      "state": "slow",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 180,
+      "latencyMs": 4111,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-13T17:47:52.151Z",
+      "checkedAt": "2026-12-13T18:16:52.939Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -101,12 +107,12 @@
         },
         "7d": {
           "ratio": 1,
-          "samples": 252
+          "samples": 253
         }
       },
       "latency24h": {
-        "p50": 158,
-        "p95": 308,
+        "p50": 160,
+        "p95": 346,
         "samples": 52
       }
     },
@@ -120,11 +126,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 181,
+      "latencyMs": 112,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-13T17:47:52.151Z",
+      "checkedAt": "2026-12-13T18:16:52.939Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -151,11 +157,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 323,
+      "latencyMs": 270,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-13T17:47:52.151Z",
+      "checkedAt": "2026-12-13T18:16:52.939Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -234,36 +240,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 49139683992,
-        "number": 2458,
+        "id": 49142704597,
+        "number": 2459,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/49139683992",
-        "headSha": "aa362118a820b585c98f7c5d4b52fd9a70635460",
-        "createdAt": "2026-12-13T17:19:32Z",
-        "startedAt": "2026-12-13T17:19:32Z",
-        "updatedAt": "2026-12-13T17:20:05Z",
-        "durationSeconds": 33
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/49142704597",
+        "headSha": "ebeb47081523428e65a8e78fa7105b6eef05b4eb",
+        "createdAt": "2026-12-13T17:47:55Z",
+        "startedAt": "2026-12-13T17:47:55Z",
+        "updatedAt": "2026-12-13T17:48:17Z",
+        "durationSeconds": 22
       },
       "lastCompletedRun": {
-        "id": 49139683992,
-        "number": 2458,
+        "id": 49142704597,
+        "number": 2459,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/49139683992",
-        "headSha": "aa362118a820b585c98f7c5d4b52fd9a70635460",
-        "createdAt": "2026-12-13T17:19:32Z",
-        "startedAt": "2026-12-13T17:19:32Z",
-        "updatedAt": "2026-12-13T17:20:05Z",
-        "durationSeconds": 33
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/49142704597",
+        "headSha": "ebeb47081523428e65a8e78fa7105b6eef05b4eb",
+        "createdAt": "2026-12-13T17:47:55Z",
+        "startedAt": "2026-12-13T17:47:55Z",
+        "updatedAt": "2026-12-13T17:48:17Z",
+        "durationSeconds": 22
       },
-      "lastSuccessAt": "2026-12-13T17:20:05Z",
+      "lastSuccessAt": "2026-12-13T17:48:17Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
