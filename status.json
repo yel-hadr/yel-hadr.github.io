@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:13:00.637Z",
+  "generatedAt": "2026-12-24T15:10:00.142Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -14,7 +14,7 @@
   },
   "history": {
     "loaded": true,
-    "samples": 366
+    "samples": 365
   },
   "monitors": [
     {
@@ -27,25 +27,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 229,
+      "latencyMs": 127,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-24T14:13:00.637Z",
+      "checkedAt": "2026-12-24T15:10:00.142Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 53
+          "samples": 52
         },
         "7d": {
           "ratio": 1,
-          "samples": 366
+          "samples": 365
         }
       },
       "latency24h": {
-        "p50": 168,
+        "p50": 166,
         "p95": 287,
-        "samples": 53
+        "samples": 52
       }
     },
     {
@@ -58,25 +58,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 243,
+      "latencyMs": 134,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-24T14:13:00.637Z",
+      "checkedAt": "2026-12-24T15:10:00.142Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 53
+          "samples": 52
         },
         "7d": {
           "ratio": 1,
-          "samples": 366
+          "samples": 365
         }
       },
       "latency24h": {
-        "p50": 188,
+        "p50": 185,
         "p95": 283,
-        "samples": 53
+        "samples": 52
       }
     },
     {
@@ -89,25 +89,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 220,
+      "latencyMs": 138,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-24T14:13:00.637Z",
+      "checkedAt": "2026-12-24T15:10:00.142Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 53
+          "samples": 52
         },
         "7d": {
           "ratio": 1,
-          "samples": 366
+          "samples": 365
         }
       },
       "latency24h": {
-        "p50": 168,
+        "p50": 167,
         "p95": 271,
-        "samples": 53
+        "samples": 52
       }
     },
     {
@@ -120,25 +120,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 212,
+      "latencyMs": 135,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-24T14:13:00.637Z",
+      "checkedAt": "2026-12-24T15:10:00.142Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 53
+          "samples": 52
         },
         "7d": {
           "ratio": 1,
-          "samples": 366
+          "samples": 365
         }
       },
       "latency24h": {
-        "p50": 169,
+        "p50": 165,
         "p95": 286,
-        "samples": 53
+        "samples": 52
       }
     },
     {
@@ -151,25 +151,25 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 376,
+      "latencyMs": 303,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-24T14:13:00.637Z",
+      "checkedAt": "2026-12-24T15:10:00.142Z",
       "uptime": {
         "24h": {
           "ratio": 1,
-          "samples": 53
+          "samples": 52
         },
         "7d": {
           "ratio": 1,
-          "samples": 366
+          "samples": 365
         }
       },
       "latency24h": {
         "p50": 251,
         "p95": 419,
-        "samples": 53
+        "samples": 52
       }
     }
   ],
@@ -185,36 +185,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 48527657274,
-        "number": 148,
-        "title": "Merge pull request #68 from yel-hadr/claude/practical-wright-0pbynp",
+        "id": 51606785622,
+        "number": 150,
+        "title": "Resume: stage or alternance, checked Legaliox figures (#69)",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48527657274",
-        "headSha": "34f356ed2fe9b0ad911b99bc3e7b0084192dbe4c",
-        "createdAt": "2026-12-10T10:41:40Z",
-        "startedAt": "2026-12-10T10:41:40Z",
-        "updatedAt": "2026-12-10T10:42:50Z",
-        "durationSeconds": 70
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/51606785622",
+        "headSha": "dfc8bee6acd71978e99b164bc8edd398203827f9",
+        "createdAt": "2026-12-24T14:40:29Z",
+        "startedAt": "2026-12-24T14:40:29Z",
+        "updatedAt": "2026-12-24T14:41:58Z",
+        "durationSeconds": 89
       },
       "lastCompletedRun": {
-        "id": 48527657274,
-        "number": 148,
-        "title": "Merge pull request #68 from yel-hadr/claude/practical-wright-0pbynp",
+        "id": 51606785622,
+        "number": 150,
+        "title": "Resume: stage or alternance, checked Legaliox figures (#69)",
         "event": "push",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/portfolio/actions/runs/48527657274",
-        "headSha": "34f356ed2fe9b0ad911b99bc3e7b0084192dbe4c",
-        "createdAt": "2026-12-10T10:41:40Z",
-        "startedAt": "2026-12-10T10:41:40Z",
-        "updatedAt": "2026-12-10T10:42:50Z",
-        "durationSeconds": 70
+        "url": "https://github.com/yel-hadr/portfolio/actions/runs/51606785622",
+        "headSha": "dfc8bee6acd71978e99b164bc8edd398203827f9",
+        "createdAt": "2026-12-24T14:40:29Z",
+        "startedAt": "2026-12-24T14:40:29Z",
+        "updatedAt": "2026-12-24T14:41:58Z",
+        "durationSeconds": 89
       },
-      "lastSuccessAt": "2026-12-10T10:42:50Z",
+      "lastSuccessAt": "2026-12-24T14:41:58Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 51597403088,
-        "number": 3022,
+        "id": 51606962598,
+        "number": 3024,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51597403088",
-        "headSha": "b46852b80fd0eeb152480679a1e7a7c5ddc08e05",
-        "createdAt": "2026-12-24T13:44:15Z",
-        "startedAt": "2026-12-24T13:44:15Z",
-        "updatedAt": "2026-12-24T13:44:47Z",
-        "durationSeconds": 32
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51606962598",
+        "headSha": "e380bd2e6fd6a1e07c73a6b1b46084651e71585d",
+        "createdAt": "2026-12-24T14:41:32Z",
+        "startedAt": "2026-12-24T14:41:32Z",
+        "updatedAt": "2026-12-24T14:42:12Z",
+        "durationSeconds": 40
       },
       "lastCompletedRun": {
-        "id": 51597403088,
-        "number": 3022,
+        "id": 51606962598,
+        "number": 3024,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51597403088",
-        "headSha": "b46852b80fd0eeb152480679a1e7a7c5ddc08e05",
-        "createdAt": "2026-12-24T13:44:15Z",
-        "startedAt": "2026-12-24T13:44:15Z",
-        "updatedAt": "2026-12-24T13:44:47Z",
-        "durationSeconds": 32
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51606962598",
+        "headSha": "e380bd2e6fd6a1e07c73a6b1b46084651e71585d",
+        "createdAt": "2026-12-24T14:41:32Z",
+        "startedAt": "2026-12-24T14:41:32Z",
+        "updatedAt": "2026-12-24T14:42:12Z",
+        "durationSeconds": 40
       },
-      "lastSuccessAt": "2026-12-24T13:44:47Z",
+      "lastSuccessAt": "2026-12-24T14:42:12Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
