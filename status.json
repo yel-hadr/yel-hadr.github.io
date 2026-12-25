@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:39:49.894Z",
+  "generatedAt": "2026-12-25T01:08:29.907Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 198,
+      "latencyMs": 225,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-25T00:39:49.894Z",
+      "checkedAt": "2026-12-25T01:08:29.907Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 181,
+      "latencyMs": 298,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-25T00:39:49.894Z",
+      "checkedAt": "2026-12-25T01:08:29.907Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,8 +74,8 @@
         }
       },
       "latency24h": {
-        "p50": 185,
-        "p95": 283,
+        "p50": 188,
+        "p95": 284,
         "samples": 53
       }
     },
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 170,
+      "latencyMs": 180,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-25T00:39:49.894Z",
+      "checkedAt": "2026-12-25T01:08:29.907Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -105,7 +105,7 @@
         }
       },
       "latency24h": {
-        "p50": 195,
+        "p50": 192,
         "p95": 295,
         "samples": 53
       }
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 200,
+      "latencyMs": 172,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-25T00:39:49.894Z",
+      "checkedAt": "2026-12-25T01:08:29.907Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -136,7 +136,7 @@
         }
       },
       "latency24h": {
-        "p50": 176,
+        "p50": 175,
         "p95": 282,
         "samples": 53
       }
@@ -151,11 +151,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 277,
+      "latencyMs": 289,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-25T00:39:49.894Z",
+      "checkedAt": "2026-12-25T01:08:29.907Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -167,7 +167,7 @@
         }
       },
       "latency24h": {
-        "p50": 257,
+        "p50": 261,
         "p95": 426,
         "samples": 53
       }
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 51691866520,
-        "number": 3047,
+        "id": 51695576946,
+        "number": 3048,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51691866520",
-        "headSha": "3d611fa66bfc0e01f57f9c2485a7993fd53c948e",
-        "createdAt": "2026-12-25T00:11:14Z",
-        "startedAt": "2026-12-25T00:11:14Z",
-        "updatedAt": "2026-12-25T00:11:48Z",
-        "durationSeconds": 34
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51695576946",
+        "headSha": "22505178cc214d64e3c160f77b8508b874023812",
+        "createdAt": "2026-12-25T00:39:53Z",
+        "startedAt": "2026-12-25T00:39:53Z",
+        "updatedAt": "2026-12-25T00:40:38Z",
+        "durationSeconds": 45
       },
       "lastCompletedRun": {
-        "id": 51691866520,
-        "number": 3047,
+        "id": 51695576946,
+        "number": 3048,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51691866520",
-        "headSha": "3d611fa66bfc0e01f57f9c2485a7993fd53c948e",
-        "createdAt": "2026-12-25T00:11:14Z",
-        "startedAt": "2026-12-25T00:11:14Z",
-        "updatedAt": "2026-12-25T00:11:48Z",
-        "durationSeconds": 34
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/51695576946",
+        "headSha": "22505178cc214d64e3c160f77b8508b874023812",
+        "createdAt": "2026-12-25T00:39:53Z",
+        "startedAt": "2026-12-25T00:39:53Z",
+        "updatedAt": "2026-12-25T00:40:38Z",
+        "durationSeconds": 45
       },
-      "lastSuccessAt": "2026-12-25T00:11:48Z",
+      "lastSuccessAt": "2026-12-25T00:40:38Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
