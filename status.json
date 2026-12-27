@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:20:09.562Z",
+  "generatedAt": "2026-12-27T14:49:02.588Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 178,
+      "latencyMs": 214,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-27T14:20:09.562Z",
+      "checkedAt": "2026-12-27T14:49:02.588Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -43,7 +43,7 @@
         }
       },
       "latency24h": {
-        "p50": 168,
+        "p50": 170,
         "p95": 254,
         "samples": 53
       }
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 267,
+      "latencyMs": 207,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-27T14:20:09.562Z",
+      "checkedAt": "2026-12-27T14:49:02.588Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,7 +74,7 @@
         }
       },
       "latency24h": {
-        "p50": 205,
+        "p50": 207,
         "p95": 295,
         "samples": 53
       }
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 422,
+      "latencyMs": 248,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-27T14:20:09.562Z",
+      "checkedAt": "2026-12-27T14:49:02.588Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -124,7 +124,7 @@
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-27T14:20:09.562Z",
+      "checkedAt": "2026-12-27T14:49:02.588Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -136,7 +136,7 @@
         }
       },
       "latency24h": {
-        "p50": 165,
+        "p50": 167,
         "p95": 229,
         "samples": 53
       }
@@ -151,11 +151,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 327,
+      "latencyMs": 272,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-27T14:20:09.562Z",
+      "checkedAt": "2026-12-27T14:49:02.588Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 52118371728,
-        "number": 3183,
+        "id": 52121838385,
+        "number": 3184,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52118371728",
-        "headSha": "aa802a63233f5ecbfc119352699109d43fd5b87d",
-        "createdAt": "2026-12-27T13:51:32Z",
-        "startedAt": "2026-12-27T13:51:32Z",
-        "updatedAt": "2026-12-27T13:52:06Z",
-        "durationSeconds": 34
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52121838385",
+        "headSha": "8def161460f96b8f2e43200daef772273a93d9ca",
+        "createdAt": "2026-12-27T14:20:13Z",
+        "startedAt": "2026-12-27T14:20:13Z",
+        "updatedAt": "2026-12-27T14:21:08Z",
+        "durationSeconds": 55
       },
       "lastCompletedRun": {
-        "id": 52118371728,
-        "number": 3183,
+        "id": 52121838385,
+        "number": 3184,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52118371728",
-        "headSha": "aa802a63233f5ecbfc119352699109d43fd5b87d",
-        "createdAt": "2026-12-27T13:51:32Z",
-        "startedAt": "2026-12-27T13:51:32Z",
-        "updatedAt": "2026-12-27T13:52:06Z",
-        "durationSeconds": 34
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52121838385",
+        "headSha": "8def161460f96b8f2e43200daef772273a93d9ca",
+        "createdAt": "2026-12-27T14:20:13Z",
+        "startedAt": "2026-12-27T14:20:13Z",
+        "updatedAt": "2026-12-27T14:21:08Z",
+        "durationSeconds": 55
       },
-      "lastSuccessAt": "2026-12-27T13:52:06Z",
+      "lastSuccessAt": "2026-12-27T14:21:08Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
