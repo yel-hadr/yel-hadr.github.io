@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:03:29.440Z",
+  "generatedAt": "2026-12-29T22:32:07.313Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 161,
+      "latencyMs": 240,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T22:03:29.440Z",
+      "checkedAt": "2026-12-29T22:32:07.313Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 240,
+      "latencyMs": 237,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T22:03:29.440Z",
+      "checkedAt": "2026-12-29T22:32:07.313Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 166,
+      "latencyMs": 235,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T22:03:29.440Z",
+      "checkedAt": "2026-12-29T22:32:07.313Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 168,
+      "latencyMs": 229,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T22:03:29.440Z",
+      "checkedAt": "2026-12-29T22:32:07.313Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -136,7 +136,7 @@
         }
       },
       "latency24h": {
-        "p50": 168,
+        "p50": 169,
         "p95": 353,
         "samples": 52
       }
@@ -151,11 +151,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 223,
+      "latencyMs": 349,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T22:03:29.440Z",
+      "checkedAt": "2026-12-29T22:32:07.313Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -167,7 +167,7 @@
         }
       },
       "latency24h": {
-        "p50": 245,
+        "p50": 248,
         "p95": 399,
         "samples": 52
       }
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 52618735441,
-        "number": 3304,
+        "id": 52623477326,
+        "number": 3305,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52618735441",
-        "headSha": "0159490ce6f0836c153f66843581016acc674290",
-        "createdAt": "2026-12-29T21:34:55Z",
-        "startedAt": "2026-12-29T21:34:55Z",
-        "updatedAt": "2026-12-29T21:35:27Z",
-        "durationSeconds": 32
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52623477326",
+        "headSha": "888dcdaf4574913cd2c98ef01f1b4645c2f77efe",
+        "createdAt": "2026-12-29T22:03:32Z",
+        "startedAt": "2026-12-29T22:03:32Z",
+        "updatedAt": "2026-12-29T22:04:05Z",
+        "durationSeconds": 33
       },
       "lastCompletedRun": {
-        "id": 52618735441,
-        "number": 3304,
+        "id": 52623477326,
+        "number": 3305,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52618735441",
-        "headSha": "0159490ce6f0836c153f66843581016acc674290",
-        "createdAt": "2026-12-29T21:34:55Z",
-        "startedAt": "2026-12-29T21:34:55Z",
-        "updatedAt": "2026-12-29T21:35:27Z",
-        "durationSeconds": 32
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52623477326",
+        "headSha": "888dcdaf4574913cd2c98ef01f1b4645c2f77efe",
+        "createdAt": "2026-12-29T22:03:32Z",
+        "startedAt": "2026-12-29T22:03:32Z",
+        "updatedAt": "2026-12-29T22:04:05Z",
+        "durationSeconds": 33
       },
-      "lastSuccessAt": "2026-12-29T21:35:27Z",
+      "lastSuccessAt": "2026-12-29T22:04:05Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
