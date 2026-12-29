@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:00:30.772Z",
+  "generatedAt": "2026-12-29T16:29:11.396Z",
   "overall": "operational",
   "reasons": [],
   "rules": {
@@ -27,11 +27,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 72,
+      "latencyMs": 336,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T16:00:30.772Z",
+      "checkedAt": "2026-12-29T16:29:11.396Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -58,11 +58,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 113,
+      "latencyMs": 597,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T16:00:30.772Z",
+      "checkedAt": "2026-12-29T16:29:11.396Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -74,8 +74,8 @@
         }
       },
       "latency24h": {
-        "p50": 210,
-        "p95": 418,
+        "p50": 214,
+        "p95": 421,
         "samples": 52
       }
     },
@@ -89,11 +89,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 241,
+      "latencyMs": 459,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T16:00:30.772Z",
+      "checkedAt": "2026-12-29T16:29:11.396Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -106,7 +106,7 @@
       },
       "latency24h": {
         "p50": 207,
-        "p95": 327,
+        "p95": 377,
         "samples": 52
       }
     },
@@ -120,11 +120,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 109,
+      "latencyMs": 148,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T16:00:30.772Z",
+      "checkedAt": "2026-12-29T16:29:11.396Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -151,11 +151,11 @@
       "state": "up",
       "ok": true,
       "statusCode": 200,
-      "latencyMs": 219,
+      "latencyMs": 339,
       "slowMs": 3000,
       "attempts": 1,
       "error": null,
-      "checkedAt": "2026-12-29T16:00:30.772Z",
+      "checkedAt": "2026-12-29T16:29:11.396Z",
       "uptime": {
         "24h": {
           "ratio": 1,
@@ -167,7 +167,7 @@
         }
       },
       "latency24h": {
-        "p50": 248,
+        "p50": 254,
         "p95": 366,
         "samples": 52
       }
@@ -234,36 +234,36 @@
       "state": "passing",
       "inProgress": false,
       "latestRun": {
-        "id": 52553246273,
-        "number": 3291,
+        "id": 52558615089,
+        "number": 3292,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52553246273",
-        "headSha": "6afd965bebe117cea6eda558e67ae4b3cdaf90f0",
-        "createdAt": "2026-12-29T15:31:51Z",
-        "startedAt": "2026-12-29T15:31:51Z",
-        "updatedAt": "2026-12-29T15:32:35Z",
-        "durationSeconds": 44
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52558615089",
+        "headSha": "0aecb126806d7cca10a23a6da6e07df422271838",
+        "createdAt": "2026-12-29T16:00:33Z",
+        "startedAt": "2026-12-29T16:00:33Z",
+        "updatedAt": "2026-12-29T16:01:06Z",
+        "durationSeconds": 33
       },
       "lastCompletedRun": {
-        "id": 52553246273,
-        "number": 3291,
+        "id": 52558615089,
+        "number": 3292,
         "title": "pages build and deployment",
         "event": "dynamic",
         "branch": "main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52553246273",
-        "headSha": "6afd965bebe117cea6eda558e67ae4b3cdaf90f0",
-        "createdAt": "2026-12-29T15:31:51Z",
-        "startedAt": "2026-12-29T15:31:51Z",
-        "updatedAt": "2026-12-29T15:32:35Z",
-        "durationSeconds": 44
+        "url": "https://github.com/yel-hadr/yel-hadr.github.io/actions/runs/52558615089",
+        "headSha": "0aecb126806d7cca10a23a6da6e07df422271838",
+        "createdAt": "2026-12-29T16:00:33Z",
+        "startedAt": "2026-12-29T16:00:33Z",
+        "updatedAt": "2026-12-29T16:01:06Z",
+        "durationSeconds": 33
       },
-      "lastSuccessAt": "2026-12-29T15:32:35Z",
+      "lastSuccessAt": "2026-12-29T16:01:06Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
@@ -280,44 +280,44 @@
       "branch": "master",
       "affectsOverall": false,
       "url": "https://github.com/yel-hadr/-Inception-of-Things/actions",
-      "state": "passing",
+      "state": "failing",
       "inProgress": false,
       "latestRun": {
-        "id": 29241298300,
-        "number": 22,
+        "id": 36407489826,
+        "number": 33,
         "title": "Scheduled",
         "event": "dynamic",
         "branch": "master",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/yel-hadr/-Inception-of-Things/actions/runs/29241298300",
+        "conclusion": "failure",
+        "url": "https://github.com/yel-hadr/-Inception-of-Things/actions/runs/36407489826",
         "headSha": "3a2cb7e9c8b4545eb91bd5f0823f282631e2af4a",
-        "createdAt": "2026-07-13T10:02:15Z",
-        "startedAt": "2026-07-13T10:02:15Z",
-        "updatedAt": "2026-12-09T06:24:37Z",
-        "durationSeconds": 12860542
+        "createdAt": "2026-09-28T10:04:42Z",
+        "startedAt": "2026-09-28T10:04:42Z",
+        "updatedAt": "2026-12-28T08:58:22Z",
+        "durationSeconds": 7858420
       },
       "lastCompletedRun": {
-        "id": 29241298300,
-        "number": 22,
+        "id": 36407489826,
+        "number": 33,
         "title": "Scheduled",
         "event": "dynamic",
         "branch": "master",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/yel-hadr/-Inception-of-Things/actions/runs/29241298300",
+        "conclusion": "failure",
+        "url": "https://github.com/yel-hadr/-Inception-of-Things/actions/runs/36407489826",
         "headSha": "3a2cb7e9c8b4545eb91bd5f0823f282631e2af4a",
-        "createdAt": "2026-07-13T10:02:15Z",
-        "startedAt": "2026-07-13T10:02:15Z",
-        "updatedAt": "2026-12-09T06:24:37Z",
-        "durationSeconds": 12860542
+        "createdAt": "2026-09-28T10:04:42Z",
+        "startedAt": "2026-09-28T10:04:42Z",
+        "updatedAt": "2026-12-28T08:58:22Z",
+        "durationSeconds": 7858420
       },
-      "lastSuccessAt": "2026-12-09T06:24:37Z",
+      "lastSuccessAt": "2026-12-20T01:16:53Z",
       "successRate": {
         "window": 20,
         "decisive": 20,
-        "succeeded": 20,
-        "rate": 1
+        "succeeded": 15,
+        "rate": 0.75
       },
       "error": null
     }
